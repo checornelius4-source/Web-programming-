@@ -1,0 +1,25 @@
+body{
+    font-family: Arial, sans-serif;
+    text-align: center;
+
+}
+
+.container{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+.box{
+    background-color: teal;
+    color: white;
+    padding: 40px;
+    flex: 1;
+
+}
+
+@media screen and (max-width: 600px){
+    .container{
+        flex-direction: column;
+    }
+}

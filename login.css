@@ -1,0 +1,56 @@
+:root{
+    --primary-color: black;
+    --background-color:#e8f5f5;
+    --card-color: white;
+    --text-color: #222;
+    --button-color: black;
+}
+
+body{
+    margin: 0;
+    font-family:Arial, sans-serif;
+    background-color: var(--background-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+
+}
+
+.login-card{
+    background-color: var(--card-color);
+    color: var(--text-color);
+    width: 300px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px gray;
+}
+
+h2{
+    text-align: center;
+    color: var(--primary-color);
+
+}
+
+label{
+    display: block;
+    margin-top: 15px;
+}
+
+input{ 
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    margin-top: 5px;
+}
+
+button{
+    width: 300px;
+    border-radius: 12px;
+    padding: 12px;
+    margin-top: 20px;
+    background-color: var(--button-color);
+    color: white;
+    border: none;
+    cursor: pointer;
+}
